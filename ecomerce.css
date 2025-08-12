@@ -1,0 +1,15 @@
+.grid-container{
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    gap: 10px;
+    background: gray;
+    padding: 20px;
+    border-radius: 20px;
+}
+
+.grid-container img{width: 50%;}
+
+.grid-container2{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+}
